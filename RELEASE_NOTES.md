@@ -1,3 +1,17 @@
+<!-- weekly-highlights:2026-12-07:start -->
+## This week — 7–13 December 2026
+
+Based on main and published releases at the time of this update.
+
+- No new runtime changes or GitHub release during 7–13 December. Existing VDI operations are unchanged.
+- No additional Horizon/backend acceptance is claimed by this weekly documentation update.
+
+### 中文
+
+- 12 月 7–13 日没有新的运行时代码变更或 GitHub Release，既有 VDI 运维行为不变。
+- 本周文档更新不代表新增 Horizon 或其他后端验收。
+<!-- weekly-highlights:2026-12-07:end -->
+
 ## v2.4.6 (2026-11-19) — Compatible MCP result contracts
 
 Keep existing truncated/hint values and add next_offset. Requires vmware-policy>=1.26.0. Tool names, arguments, defaults and confirmation checks are unchanged.

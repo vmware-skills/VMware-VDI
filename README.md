@@ -2,6 +2,17 @@
 
 # VMware-VDI
 
+<!-- weekly-highlights:2026-12-07:start -->
+## This week — 7–13 December 2026
+
+Based on main and published releases at the time of this update.
+
+- No new runtime changes or GitHub release during 7–13 December. Existing VDI operations are unchanged.
+- No additional Horizon/backend acceptance is claimed by this weekly documentation update.
+
+See [release notes](RELEASE_NOTES.md) for details.
+<!-- weekly-highlights:2026-12-07:end -->
+
 <a id="readme-overview"></a>
 
 Investigate Horizon desktops and sessions with focused operational tools.

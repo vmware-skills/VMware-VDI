@@ -2,6 +2,17 @@
 
 # VMware-VDI
 
+<!-- weekly-highlights:2026-12-07:start -->
+## 本周更新 — 2026 年 12 月 7–13 日
+
+以下区分截至本次更新时的主线改动与已发布内容。
+
+- 12 月 7–13 日没有新的运行时代码变更或 GitHub Release，既有 VDI 运维行为不变。
+- 本周文档更新不代表新增 Horizon 或其他后端验收。
+
+详见[发布说明](RELEASE_NOTES.md)。
+<!-- weekly-highlights:2026-12-07:end -->
+
 <a id="readme-overview"></a>
 
 通过专业运维工具调查 Horizon 桌面与会话。
