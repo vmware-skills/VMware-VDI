@@ -51,7 +51,7 @@ which shares the same `/rest/v1` API lineage).
 | **Ops actions** | session logoff/disconnect/message, machine reset/maintenance/remove | 6 | 6 W |
 | **Tasks** | task status; image push, task cancel | 3 | 1 R / 2 W |
 
-**27 [MCP](https://github.com/vmware-skills/marketplace/blob/main/docs/mcp-guide.md) tools (16 read / 11 write).** Reads are strictly non-destructive. Writes preview their blast
+**[27 MCP tools](https://github.com/vmware-skills/marketplace/blob/main/docs/mcp-guide.md) (16 read / 11 write).** Reads are strictly non-destructive. Writes preview their blast
 radius, are double-confirmed at the CLI, and are audit-logged.
 
 ## Quick Install
